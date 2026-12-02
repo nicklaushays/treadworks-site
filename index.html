@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="TreadWorks: run a small tire shop and turn rubber into lap time. A racing game for iPhone and iPad.">
+<meta name="robots" content="index, follow">
+<link rel="icon" href="data:,">
+<title>TreadWorks</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #faf8f4; --fg: #1c1b19; --muted: #5a5650; --card: #ffffff; --line: #e3ded4;
+    --accent: #b3261e;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141312; --fg: #eeebe6; --muted: #b4aea5; --card: #1f1d1b; --line: #38342f;
+      --accent: #ff8f85;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 1.0625rem/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, Roboto, "Helvetica Neue", Arial, sans-serif;
+    padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  }
+  .wrap { max-width: 42rem; margin: 0 auto; padding: 0 1.25rem; }
+  nav { padding: 1rem 0; border-bottom: 1px solid var(--line); }
+  nav a { margin-right: 1.25rem; display: inline-block; padding: 0.5rem 0; min-height: 44px; }
+  nav a[aria-current="page"] { font-weight: 700; text-decoration: none; color: var(--fg); }
+  h1 { font-size: 2.4rem; line-height: 1.1; margin: 2rem 0 0.5rem; letter-spacing: -0.01em; }
+  h2 { font-size: 1.25rem; line-height: 1.3; margin: 2rem 0 0.5rem; }
+  p, ul { margin: 0 0 1rem; }
+  ul { padding-left: 1.25rem; }
+  li { margin-bottom: 0.4rem; }
+  a { color: var(--accent); text-underline-offset: 0.15em; }
+  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+  .tagline { font-size: 1.2rem; color: var(--muted); margin-bottom: 1.5rem; }
+  .stripe { height: 10px; border-radius: 5px; margin: 0 0 1.5rem;
+            background: repeating-linear-gradient(-45deg, var(--accent) 0 12px, transparent 12px 24px); opacity: 0.85; }
+  .links { list-style: none; padding: 0; display: grid; gap: 0.75rem; }
+  .links a { display: block; background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+             padding: 0.9rem 1.1rem; min-height: 44px; text-decoration: none; font-weight: 600; }
+  .links span { display: block; font-weight: 400; color: var(--muted); font-size: 0.95rem; }
+  footer { margin: 3rem 0 2rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.95rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav aria-label="Site">
+    <a href="index.html" aria-current="page">TreadWorks</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="support.html">Support</a>
+  </nav>
+
+  <main>
+    <h1>TreadWorks</h1>
+    <p class="tagline">Run a small tire shop. Turn rubber into lap time.</p>
+    <div class="stripe" aria-hidden="true"></div>
+
+    <p>TreadWorks is a racing game for iPhone and iPad. Your tires go on a race car that laps a circuit by itself, seen from above. Every lap pays cash. When the tires wear out, the car pits for a fresh set, and you spend your cash on tire upgrades, new cars and new circuits so the laps get faster and pay more.</p>
+    <p>Check in for a minute, spend, pick a compound, and watch the lap times fall. The car keeps earning while you are away.</p>
+    
+    <h2 id="help">Help and policies</h2>
+    <ul class="links">
+      <li><a href="support.html">Support<span>Contact, restoring purchases, cancelling TreadWorks Pro, refunds</span></a></li>
+      <li><a href="privacy.html">Privacy Policy<span>The game collects no personal data; your progress stays on your device</span></a></li>
+      <li><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use<span>Apple’s standard license agreement</span></a></li>
+    </ul>
+  </main>
+
+  <footer>
+    <p>TreadWorks is made by an independent developer. Contact: <a href="mailto:treadworksgamesupport@gmail.com">treadworksgamesupport@gmail.com</a></p>
+  </footer>
+</div>
+</body>
+</html>
